@@ -1,0 +1,60 @@
+# RUEX TEAM — XcodeGen project spec · © 2026 RECO STUDIO
+name: RUEXTEAM
+options:
+  bundleIdPrefix: xyz.xreco
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "2.2.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGN_IDENTITY: ""
+    DEVELOPMENT_TEAM: ""
+targets:
+  RUEXTEAM:
+    type: application
+    platform: iOS
+    sources:
+      - path: RUEX
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: xyz.xreco.ruexteam
+        PRODUCT_NAME: RUEXTEAM
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+    info:
+      path: RUEX/Info.plist
+      properties:
+        CFBundleDisplayName: RUEX TEAM
+        CFBundleName: RUEXTEAM
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UIUserInterfaceStyle: Dark
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: false
+        UILaunchScreen:
+          UIColorName: LaunchBg
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        LSApplicationQueriesSchemes:
+          - happ
+        CFBundleURLTypes:
+          - CFBundleURLName: xyz.xreco.ruexteam
+            CFBundleURLSchemes:
+              - ruexteam
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    scheme: {}
